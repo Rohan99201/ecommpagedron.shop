@@ -1,0 +1,119 @@
+/* pages/index.module.css */
+.hero {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  padding: 80px 0;
+}
+.hero .container { position: relative; z-index: 2; }
+.heroEye {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 7vw, 96px);
+  font-weight: 900;
+  line-height: 1.05;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+.heroTitle em {
+  font-style: italic;
+  color: var(--accent);
+}
+.heroSub {
+  font-size: 17px;
+  color: var(--muted);
+  max-width: 440px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+.heroCta {
+  font-size: 12px;
+}
+.heroDeco {
+  position: absolute;
+  right: -80px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.decoRing {
+  width: 480px;
+  height: 480px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  opacity: 0.5;
+}
+.decoRing2 {
+  position: absolute;
+  top: 60px;
+  left: 60px;
+  right: 60px;
+  bottom: 60px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  opacity: 0.15;
+}
+
+.filtersSection {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
+  position: sticky;
+  top: 64px;
+  z-index: 50;
+  background: rgba(10,10,10,0.9);
+  backdrop-filter: blur(12px);
+}
+.filtersInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.filterBtn {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid transparent;
+  border-radius: 3px;
+  padding: 6px 16px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-family: var(--font-mono);
+  transition: all 0.15s;
+}
+.filterBtn:hover {
+  color: var(--text);
+  border-color: var(--border);
+}
+.filterBtn.active {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.count {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.grid { padding: 48px 0 96px; }
+.gridInner {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
